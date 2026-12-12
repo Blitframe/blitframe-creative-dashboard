@@ -89,7 +89,7 @@ export function App() {
       <header className="top">
         <div className="top-inner">
           <a className="brand" href="https://codeartworks.com/blitframe" target="_blank" rel="noreferrer">
-            <img src="/codeartworks-mark.png" width="26" height="26" alt="" />
+            <img src="/blitframe-mark.png" width="34" height="20" alt="" />
             Blitframe
           </a>
           <span className="crumb">Examples<span aria-hidden="true">/</span>Creative dashboard</span>
@@ -131,7 +131,7 @@ export function App() {
       </main>
 
       <footer className="foot">
-        <span>An example of the <a href={DOCS} target="_blank" rel="noreferrer">Blitframe API</a> by Code Artworks.</span>
+        <span>An example of the <a href={DOCS} target="_blank" rel="noreferrer">Blitframe API</a>.</span>
         <span>The API key stays on this app's server. The page never sees it.</span>
       </footer>
     </>

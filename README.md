@@ -140,4 +140,4 @@ The tests also check every campaign folder: its starting cards and its example C
 
 ## License
 
-[MIT](LICENSE). The templates, their art and the generated variants are Code Artworks' own, and you may use them with the code.
+[MIT](LICENSE). The templates, their art and the generated variants are Blitframe's own, and you may use them with the code.
