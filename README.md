@@ -2,7 +2,7 @@
 
 ![Eight variants of four ads, rendered by Blitframe](docs/campaigns.webp)
 
-Four ad campaigns, each a template with a library of art, and one dashboard to make variants of them on the [Blitframe API](https://codeartworks.com/docs/blitframe). Every card is a variant, kept in your workspace as a [variation](https://codeartworks.com/docs/blitframe/variations) of the project: pick its look, mix its art, change its copy, give it a motion style, or load a whole campaign from a CSV. Press **Render** and every changed card is saved and rendered in one go. Each video starts playing in its card while it is still rendering, the page times the whole run, and when it is done you download every video as one ZIP.
+Four ad campaigns, each a template with a library of art, and one dashboard to make variants of them on the [Blitframe API](https://blitframe.com/docs/blitframe). Every card is a variant, kept in your workspace as a [variation](https://blitframe.com/docs/blitframe/variations) of the project: pick its look, mix its art, change its copy, give it a motion style, or load a whole campaign from a CSV. Press **Render** and every changed card is saved and rendered in one go. Each video starts playing in its card while it is still rendering, the page times the whole run, and when it is done you download every video as one ZIP.
 
 | Campaign | Template | Variants |
 |---|---|---|
@@ -17,13 +17,13 @@ Every campaign also has five motion styles: **Slam**, **Drop in**, **Spin**, **S
 
 ## What it shows
 
-- Pushing a template folder (`data.json`, its images, a library of alternatives and [text fitting](https://codeartworks.com/docs/blitframe/text-fitting) rules) to a project, and reusing it on every start.
-- Finding layers by name with [`GET /v1/versions/{id}/layers`](https://codeartworks.com/docs/blitframe/layers#editable-layers).
-- Every card as a [variation](https://codeartworks.com/docs/blitframe/variations) named after it, such as `card-supply-drop`. New cards are made by a [batch of variations](https://codeartworks.com/docs/blitframe/variations#create-many-variations), and a card that already exists gets a [partial edit](https://codeartworks.com/docs/blitframe/projects#partial-edits). Its [replacements](https://codeartworks.com/docs/blitframe/layers#replacements) change text, keep line breaks, and swap images for other files in the same version (`path`, fitted with `contain` or `cover`). No uploads are needed.
-- One [batch render](https://codeartworks.com/docs/blitframe/renders#batch-renders) of every changed card, each row naming its card's variation.
-- Following every render with one status call, playing each over [live HLS](https://codeartworks.com/docs/blitframe/renders#live-hls) while it renders, stopping a batch, and packing the videos into one [ZIP](https://codeartworks.com/docs/blitframe/renders#download-many-videos-as-one-zip).
+- Pushing a template folder (`data.json`, its images, a library of alternatives and [text fitting](https://blitframe.com/docs/blitframe/text-fitting) rules) to a project, and reusing it on every start.
+- Finding layers by name with [`GET /v1/versions/{id}/layers`](https://blitframe.com/docs/blitframe/layers#editable-layers).
+- Every card as a [variation](https://blitframe.com/docs/blitframe/variations) named after it, such as `card-supply-drop`. New cards are made by a [batch of variations](https://blitframe.com/docs/blitframe/variations#create-many-variations), and a card that already exists gets a [partial edit](https://blitframe.com/docs/blitframe/projects#partial-edits). Its [replacements](https://blitframe.com/docs/blitframe/layers#replacements) change text, keep line breaks, and swap images for other files in the same version (`path`, fitted with `contain` or `cover`). No uploads are needed.
+- One [batch render](https://blitframe.com/docs/blitframe/renders#batch-renders) of every changed card, each row naming its card's variation.
+- Following every render with one status call, playing each over [live HLS](https://blitframe.com/docs/blitframe/renders#live-hls) while it renders, stopping a batch, and packing the videos into one [ZIP](https://blitframe.com/docs/blitframe/renders#download-many-videos-as-one-zip).
 - Rendering only the cards that changed since their last video, and showing the exact requests before they are sent.
-- Motion styles you switch per card. Each is a [variation](https://codeartworks.com/docs/blitframe/variations) of the project whose `data.json` animates the entrance of chosen layers, so a card's variation starts from its motion's version, and new cards are made by one batch of variations per motion.
+- Motion styles you switch per card. Each is a [variation](https://blitframe.com/docs/blitframe/variations) of the project whose `data.json` animates the entrance of chosen layers, so a card's variation starts from its motion's version, and new cards are made by one batch of variations per motion.
 - A field that fills a second, taller layer when its art is vertical, so a tall card keeps a good size in the same spot.
 - Loading a campaign from a CSV, with example CSVs for every campaign.
 - Connecting with your own API key from the page, kept by the app's server and never by the page.
@@ -45,7 +45,7 @@ You need [Node.js](https://nodejs.org) 22.18 or later and a Blitframe API key. T
    ```
 
 3. Paste your API key when the dashboard asks for it. You create one in **Console → API keys** at
-   [app.codeartworks.com/blitframe/api-keys](https://app.codeartworks.com/blitframe/api-keys). The dashboard's own server checks the key
+   [app.blitframe.com/blitframe/api-keys](https://app.blitframe.com/blitframe/api-keys). The dashboard's own server checks the key
    with Blitframe and saves it to `.env`, which git ignores, so the next start connects by itself. You can also put it in `.env`
    yourself, as `.env.example` shows, and **Key** in the header changes it later.
 
@@ -136,7 +136,7 @@ The tests also check every campaign folder: its starting cards and its example C
 | A motion change does not show | The motions are made when the server pushes the template. Restart the dashboard after changing `effects`. |
 | Old cards in the project | Each card is a variation named after it, so a renamed card is saved as a new one. Delete the old variations with `DELETE /v1/projects/{id}/variations/{name}`. |
 
-[Errors](https://codeartworks.com/docs/blitframe/errors) lists every error code.
+[Errors](https://blitframe.com/docs/blitframe/errors) lists every error code.
 
 ## License
 

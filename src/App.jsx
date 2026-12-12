@@ -6,7 +6,7 @@ import {
 import { PlaybackVideo } from "./PlaybackVideo.jsx";
 import { campaignCsv, cardStatus, isFinished, jsonTokens, lookOf, mergeRender, needsRender, sharedLook, signature, uniqueName } from "./table.js";
 
-const DOCS = "https://codeartworks.com/docs/blitframe";
+const DOCS = "https://blitframe.com/docs/blitframe";
 
 // Each campaign's cards, renders and timings, kept while another campaign is open.
 const saved = new Map();
@@ -88,7 +88,7 @@ export function App() {
     <>
       <header className="top">
         <div className="top-inner">
-          <a className="brand" href="https://codeartworks.com/blitframe" target="_blank" rel="noreferrer">
+          <a className="brand" href="https://blitframe.com/blitframe" target="_blank" rel="noreferrer">
             <img src="/blitframe-mark.png" width="34" height="20" alt="" />
             Blitframe
           </a>
@@ -174,7 +174,7 @@ function Connect({ reason, onConnected, onCancel }) {
             {state.busy ? "Checking the key" : "Connect"}
           </button>
           {onCancel ? <button type="button" className="secondary" onClick={onCancel}>Cancel</button> : null}
-          <a href="https://app.codeartworks.com/blitframe/api-keys" target="_blank" rel="noreferrer">Create a key in the console<ArrowSquareOut /></a>
+          <a href="https://app.blitframe.com/blitframe/api-keys" target="_blank" rel="noreferrer">Create a key in the console<ArrowSquareOut /></a>
         </div>
         <p className="hint">
           This app's own server checks the key with Blitframe and saves it to <code>.env</code> on this computer, so the next start
