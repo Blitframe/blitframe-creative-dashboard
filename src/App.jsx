@@ -174,7 +174,7 @@ function Connect({ reason, onConnected, onCancel }) {
             {state.busy ? "Checking the key" : "Connect"}
           </button>
           {onCancel ? <button type="button" className="secondary" onClick={onCancel}>Cancel</button> : null}
-          <a href="https://app.codeartworks.com/blitframe/api-keys" target="_blank" rel="noreferrer">Create a key in the console<ArrowSquareOut /></a>
+          <a href="https://app.blitframe.com/blitframe/api-keys" target="_blank" rel="noreferrer">Create a key in the console<ArrowSquareOut /></a>
         </div>
         <p className="hint">
           This app's own server checks the key with Blitframe and saves it to <code>.env</code> on this computer, so the next start
