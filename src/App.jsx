@@ -6,7 +6,7 @@ import {
 import { PlaybackVideo } from "./PlaybackVideo.jsx";
 import { campaignCsv, cardStatus, isFinished, jsonTokens, lookOf, mergeRender, needsRender, sharedLook, signature, uniqueName } from "./table.js";
 
-const DOCS = "https://codeartworks.com/docs/blitframe";
+const DOCS = "https://blitframe.com/docs";
 
 // Each campaign's cards, renders and timings, kept while another campaign is open.
 const saved = new Map();
@@ -88,7 +88,7 @@ export function App() {
     <>
       <header className="top">
         <div className="top-inner">
-          <a className="brand" href="https://codeartworks.com/blitframe" target="_blank" rel="noreferrer">
+          <a className="brand" href="https://blitframe.com/blitframe" target="_blank" rel="noreferrer">
             <img src="/blitframe-mark.png" width="34" height="20" alt="" />
             Blitframe
           </a>
